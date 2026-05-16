@@ -4,13 +4,15 @@ Note:  You need to have `uv` installed.
 
 iaqualink-py now comes with an optional cli tool that can help you validate at least a few things without having to touch your Home Assistant installation
 
-Use the following for a one-shot run:
+Use the following command to get a list of devices from your account, you will need to create a `~/.config/iaqualink/config.yaml` file or pass --username and --password as arguments.
 
 ```bash
-uvx --from "iaqualink[cli] @ git+https://github.com/flz/iaqualink-py.git@<branch>" iaqualink --debug
+uvx --from "iaqualink[cli] @ git+https://github.com/flz/iaqualink-py.git@<branch>" iaqualink --debug status
 ```
 
-If you want to install it and be able to make changes:
+See available commands using --help.
+
+If you want to install the tool and be able to make changes:
 
 ```bash
 uv tool install "iaqualink[cli] @ git+https://github.com/flz/iaqualink-py.git@<branch>"
