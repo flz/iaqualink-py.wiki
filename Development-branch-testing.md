@@ -10,7 +10,14 @@ Use the following command to get a list of devices from your account, you will n
 uvx --from "iaqualink[cli] @ git+https://github.com/flz/iaqualink-py.git@<branch>" iaqualink --debug status
 ```
 
-See available commands using --help.
+To capture all requests/responses in a file (feel free to share them so I can include in a regression suite!), use this:
+
+```bash
+uvx --from "iaqualink[cli] @ git+https://github.com/flz/iaqualink-py.git@<branch>" iaqualink --capture iaqualink.jsonl status
+jq -C '.' iaqualink.jsonl | less -R  # to inspect the log file
+```
+
+See all available commands using --help.
 
 If you want to install the tool and be able to make changes:
 
