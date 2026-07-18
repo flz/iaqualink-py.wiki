@@ -30,11 +30,7 @@ uv tool install "iaqualink[cli] @ git+https://github.com/flz/iaqualink-py.git@<b
 This will create a python virtual environment and install a development branch of home-assistant that uses the <branch> iaqualink-py branch instead of the regular release.
 
 ```bash
-uv venv test-iaqualink -p 3.14
-source test-iaqualink/bin/activate
-uv pip install git+https://github.com/flz/home-assistant@<branch>
-mkdir ./config
-python3.14 -m homeassistant -c ./config/
+uvx --from "git+https://github.com/flz/home-assistant@<branch>" python -m homeassistant
 ```
 
 Then go to https://localhost:8123/, set up this test home-assistant install and add the iaqualink integration from the UI.
